@@ -19,6 +19,6 @@ These are unmodified copies. `.skill-lock.json` records the exact source of each
 | create-verification-skill, maintain-verification-skill, no-comments, unslop | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) | MIT |
 | find-skills | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT |
 | frontend-design | [anthropics/skills](https://github.com/anthropics/skills) | See [LICENSE.txt](frontend-design/LICENSE.txt) |
-| grill-me, grilling, improve-codebase-architecture, writing-for-agents | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT |
+| improve-codebase-architecture, writing-for-agents | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT |
 | install-anti-slop | [dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) | MIT |
 | trees | [pierrecomputer/pierre](https://github.com/pierrecomputer/pierre) | Apache-2.0 |
